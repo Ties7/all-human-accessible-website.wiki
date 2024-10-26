@@ -168,7 +168,7 @@ Ontwerpen
 
 
 **Bouwen:**
-
+Verder aan css voor de vragenlijst pagina
 
 **Integreren:**
 Website live voor sprint review
