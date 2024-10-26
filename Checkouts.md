@@ -147,7 +147,6 @@ Feedback verwerken
 
 
 **Workshops:**
-
 Presentaties WCAG audit
 https://github.com/Ties7/wcag-audit/wiki/wcag%E2%80%90audit 
 
@@ -158,3 +157,31 @@ I Love Web Dion
 Over toegankelijkheid: 
 Animaties weglaten op basis van hoe sterk de cpu is.
 Bij websites die gaan om de functie (bank, webshop etc..) minder animaties dan websites die gaan om uiterlijk zoals bijvoorbeeld een portfolio website.
+
+---
+
+Week 2
+
+**Analyse:**
+Contrastverhouding test op eigen website
+Ontwerpen
+
+
+**Bouwen:**
+
+
+**Integreren:**
+Website live voor sprint review
+ReadMe maken en online zetten
+Testen
+Sprint review voorbereiden
+Sprint review met opdrachtgever
+
+**Workshops:**
+
+Kleur en Contrast
+https://github.com/Ties7/all-human-accessible-website/issues/5
+https://github.com/Ties7/all-human-accessible-website/issues/6
+https://github.com/Ties7/all-human-accessible-website/issues/7
+https://github.com/Ties7/all-human-accessible-website/issues/8
+—
