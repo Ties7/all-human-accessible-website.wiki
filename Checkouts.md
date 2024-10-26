@@ -173,7 +173,8 @@ Ontwerpen
 **Integreren:**
 Website live voor sprint review
 ReadMe maken en online zetten
-Testen
+
+**Testen:**
 Sprint review voorbereiden
 Sprint review met opdrachtgever
 
