@@ -128,15 +128,19 @@ Week 1
 **Analyse**
 Feedback van opdrachtgever opschrijven en klein beetje plannen
 Lighthouse test
+
 **Ontwerpen**
 Prototype maken voor de ‘vragenlijst’ pagina’s
 Prototype uitwerken in figma
 https://github.com/Ties7/all-human-accessible-website/issues/9 
+
 **Bouwen**
 Figma design omzetten naar HTML
 CSS toevoegen aan HTML
+
 **Integreren**
 Website live zetten in github
+
 **Testen**
 Issues van code review verwerken
 Feedback verwerken
