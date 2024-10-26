@@ -125,56 +125,18 @@ Je hebt gestructureerd gewerkt met behulp van de development-lifecycle en je heb
 De development-lifecycle:
 Week 1
 
-Analyse
-- Feedback van opdrachtgever opschrijven en klein beetje plannen
-- Lighthouse test
-Ontwerpen
-- Prototype maken voor de ‘vragenlijst’ pagina’s
-- Prototype uitwerken in figma
+**Analyse**
+Feedback van opdrachtgever opschrijven en klein beetje plannen
+Lighthouse test
+**Ontwerpen**
+Prototype maken voor de ‘vragenlijst’ pagina’s
+Prototype uitwerken in figma
 https://github.com/Ties7/all-human-accessible-website/issues/9 
-Bouwen
-- Figma design omzetten naar HTML
-- CSS toevoegen aan HTML
-Integreren
-- Website live zetten in github
-Testen
-- Issues van code review verwerken
-- Feedback verwerken
-
-
-Workshops:
-Presentaties WCAG audit
-https://github.com/Ties7/wcag-audit/wiki/wcag%E2%80%90audit 
-
-User Experience van HTML
-https://github.com/Ties7/all-human-accessible-website/issues/1 
-
-I Love Web Dion
-Over toegankelijkheid: 
-Animaties weglaten op basis van hoe sterk de cpu is.
-Bij websites die gaan om de functie (bank, webshop etc..) minder animaties dan websites die gaan om uiterlijk zoals bijvoorbeeld een portfolio website.
-—
-Week 2
-
-Analyse
-- Contrastverhouding test op eigen website
-Ontwerpen
-
-
-Bouwen
-
-
-Integreren
-- Website live voor sprint review
-- ReadMe maken en online zetten
-Testen
-- Sprint review voorbereiden
-- Sprint review met opdrachtgever
-
-Workshops:
-Kleur en Contrast
-https://github.com/Ties7/all-human-accessible-website/issues/5
-https://github.com/Ties7/all-human-accessible-website/issues/6
-https://github.com/Ties7/all-human-accessible-website/issues/7
-https://github.com/Ties7/all-human-accessible-website/issues/8
-—
+**Bouwen**
+Figma design omzetten naar HTML
+CSS toevoegen aan HTML
+**Integreren**
+Website live zetten in github
+**Testen**
+Issues van code review verwerken
+Feedback verwerken
